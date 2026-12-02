@@ -1,0 +1,43 @@
+# ============================================================
+# .gitignore · Calculadora de iniciativas (magIA)
+# Objetivo: que nunca se suban a un repositorio claves, certificados
+# ni datos reales de la empresa. La app solo debe versionar
+# index.html, README.md y este archivo.
+# ============================================================
+
+# --- Variables de entorno y secretos ---
+.env
+.env.*
+!.env.example
+*.env
+
+# --- Claves y certificados ---
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+
+# --- Carpetas de datos reales ---
+# SUPUESTO: no hay una carpeta con nombre definido; se cubren los nombres comunes.
+# Si tus datos reales viven en otra carpeta, agrégala aquí con / al final.
+datos-reales/
+datos_reales/
+datos/
+data/
+real/
+reales/
+confidencial/
+privado/
+
+# --- Exportaciones que pueden contener cifras reales ---
+*.xlsx
+*.xls
+*.csv
+
+# --- Archivos del sistema y del editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
